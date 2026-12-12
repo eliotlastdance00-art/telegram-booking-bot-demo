@@ -4,6 +4,8 @@
 
 A small-business Telegram bot that answers common questions, shows services and prices, takes bookings step by step, and forwards each confirmed booking to the owner's Telegram.
 
+![Booking bot: customer books in one tap, owner gets the request instantly](docs/screenshot.jpg)
+
 ## Features
 
 - `/start` menu with inline buttons: FAQs, booking, contact
@@ -39,10 +41,15 @@ python -m unittest discover -s tests -v
 
 Edit the texts and prices in `bot.py` (`faq_callback`, `menu_callback`, `booking_name`). Typical extras: Google Sheets logging, multiple languages, admin commands, payments.
 
-## Need one for your business?
+Built with [python-telegram-bot](https://python-telegram-bot.org/) v22. MIT license.
 
-BotForge Studio builds custom Telegram bots for cafes, shops, salons and service businesses. Built with [python-telegram-bot](https://python-telegram-bot.org/) v22.
+## More demos
 
-## License
+- [Telegram cafe order bot](https://github.com/eliotlastdance00-art/telegram-cafe-order-bot-demo)
+- [Telegram lead bot with Google Sheets](https://github.com/eliotlastdance00-art/telegram-sheets-lead-bot-demo)
 
-MIT
+## Want a bot like this for your business?
+
+I build custom Telegram bots for cafes, salons, shops and service businesses: bookings, orders, lead forms, Google Sheets, admin notifications and 24/7 hosting.
+
+<a href="https://www.fiverr.com/s/zAzbLoe"><img src="https://img.shields.io/badge/Order%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Order on Fiverr" /></a>
